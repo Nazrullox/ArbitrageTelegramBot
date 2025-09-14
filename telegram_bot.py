@@ -6,8 +6,8 @@ from collections import defaultdict
 import time
 
 # Token va CHAT_ID ni environment variables orqali oling
-TOKEN = os.getenv("TOKEN") or "YOUR_BOT_TOKEN"
-CHAT_ID = os.getenv("CHAT_ID") or "YOUR_CHAT_ID"
+TOKEN = os.getenv("TOKEN") or "8416834449:AAGNAh8eBOKfWEce8pnJMiVt-ch8Hi8yJVg"
+CHAT_ID = os.getenv("CHAT_ID") or "6768212190"
 CSV_FILE = 'ProfitLog.csv'
 
 bot = telebot.TeleBot(TOKEN)
